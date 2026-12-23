@@ -328,21 +328,5 @@ Stage 2 spawns one child process per CARLA map to work around a segfault in `cli
 
 ---
 
-## Citation
 
-```bibtex
-@article{llm_cf_v2_2025,
-  title   = {{LLM\_CF\_v2}: A Large-Scale Synthetic Car-Following Dataset
-             with {LLM}-Proposed {IDM} Parameters and Multimodal {VQA} Pairs},
-  author  = {<authors>},
-  journal = {IEEE Transactions on Intelligent Transportation Systems},
-  year    = {2025},
-  note    = {Under review}
-}
-```
 
----
-
-## License
-
-MIT License. See `LICENSE` for details.
